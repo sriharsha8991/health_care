@@ -1,0 +1,39 @@
+# Healthcare Virtual Assistant - Git Ignore File
+
+# Environment variables (contains sensitive API keys and credentials)
+.env
+!.env.example
+
+# Google API credentials (NEVER commit these)
+credentials.json
+token.json
+pages/token.json
+
+# Data storage files (may contain sensitive patient information)
+data/
+*.json.backup
+
+# Python cache
+venv
+__pycache__/
+*.pyc
+*.py[cod]
+*$py.class
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Logs
+logs/
+*.log
+
+# Reports and uploaded files
+src/reports/
+
+# Streamlit cache
+.streamlit/
+
+# Note: requirements.txt and other config files should be committed
